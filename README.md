@@ -62,7 +62,7 @@ jobs:
   scan:
     runs-on: ubuntu-latest
     steps:
-      - uses: YOUR-USER/patchwarden@v0.1.0
+      - uses: aaravxsingh15/patchwardern@v0.1.0
         with:
           fail_on: red        # red | yellow | green | never
           comment: "true"
