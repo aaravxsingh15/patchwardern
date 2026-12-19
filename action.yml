@@ -1,0 +1,26 @@
+name: PatchWarden
+description: Flags risky and possibly malicious changes in pull requests (CI tampering, typosquats, hidden payloads, Trojan Source).
+author: PatchWarden contributors
+branding:
+  icon: shield
+  color: orange
+inputs:
+  token:
+    description: Token used to read the pull request and post the comment.
+    default: ${{ github.token }}
+  fail_on:
+    description: Lowest verdict that fails the job: red, yellow, green or never.
+    default: red
+  comment:
+    description: Post (and keep updating) a comment with the report on the pull request.
+    default: "true"
+outputs:
+  level:
+    description: green, yellow or red
+  score:
+    description: Risk score from 0 to 100
+runs:
+  using: docker
+  image: Dockerfile
+  args:
+    - action

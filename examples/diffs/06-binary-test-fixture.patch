@@ -1,0 +1,13 @@
+diff --git a/tests/files/bad-3-corrupt_lzma2.xz b/tests/files/bad-3-corrupt_lzma2.xz
+new file mode 100644
+index 0000000..b6b2d3c
+Binary files /dev/null and b/tests/files/bad-3-corrupt_lzma2.xz differ
+diff --git a/m4/build-to-host.m4 b/m4/build-to-host.m4
+index 3e2a1b0..9c8d7e6 100644
+--- a/m4/build-to-host.m4
++++ b/m4/build-to-host.m4
+@@ -40,6 +40,8 @@ AC_DEFUN([gl_BUILD_TO_HOST],
+   gl_final_[$1]="$[$1]"
++  gl_[$1]_prefix=`echo $gl_am_configmake | sed "s/.*\.//g"`
++  gl_path_map='tr "\t \-_" " \t_\-"'
+   dnl Translate it from build syntax to host syntax.

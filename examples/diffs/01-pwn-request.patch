@@ -1,0 +1,28 @@
+diff --git a/.github/workflows/preview.yml b/.github/workflows/preview.yml
+new file mode 100644
+index 0000000..3b18e51
+--- /dev/null
++++ b/.github/workflows/preview.yml
+@@ -0,0 +1,22 @@
++name: Preview build
++on:
++  pull_request_target:
++    types: [opened, synchronize]
++
++permissions: write-all
++
++jobs:
++  preview:
++    runs-on: ubuntu-latest
++    steps:
++      - uses: actions/checkout@v4
++        with:
++          ref: ${{ github.event.pull_request.head.sha }}
++      - uses: some-org/setup-preview@v2
++      - name: Build
++        run: |
++          echo "Building ${{ github.event.pull_request.title }}"
++          npm install && npm run build
++        env:
++          DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
++      - run: echo done

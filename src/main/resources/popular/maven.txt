@@ -1,0 +1,26 @@
+# Widely used Maven artifactIds, used for the typosquat check.
+junit
+junit-jupiter
+mockito-core
+guava
+commons-lang3
+commons-io
+commons-codec
+jackson-databind
+jackson-core
+gson
+slf4j-api
+logback-classic
+log4j-core
+spring-core
+spring-boot-starter
+spring-boot-starter-web
+hibernate-core
+lombok
+httpclient
+okhttp
+netty-all
+postgresql
+mysql-connector-java
+h2
+assertj-core

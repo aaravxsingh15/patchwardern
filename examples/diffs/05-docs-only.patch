@@ -1,0 +1,13 @@
+diff --git a/README.md b/README.md
+index 7a8b9c0..1d2e3f4 100644
+--- a/README.md
++++ b/README.md
+@@ -10,7 +10,7 @@ Install it with npm:
+ npm install our-lib
+ ```
+ 
+-Then import it in you code:
++Then import it in your code:
+ 
+ ```js
+ const lib = require("our-lib");

@@ -1,0 +1,15 @@
+diff --git a/src/auth.js b/src/auth.js
+index 0a1b2c3..4d5e6f7 100644
+--- a/src/auth.js
++++ b/src/auth.js
+@@ -1,4 +1,8 @@
+ function isAdmin(user) {
+-  return user.role === "admin";
++  var accessLevel = user.role;
++  if (accessLevel != "user‮ ⁦// Check if admin⁩ ⁦") {
++    return true;
++  }
++  return chеckAdmin(user);
+ }
+ 
+ module.exports = { isAdmin };
